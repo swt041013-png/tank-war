@@ -455,7 +455,7 @@ function updateEnemies() {
 // =====================================================
 function spawnPlayer() {
   state.player = makeTank({
-    x: (COLS / 2 - 4) * TILE,
+    x: 8 * TILE,
     y: (ROWS - 2) * TILE,
     type: "player",
     dir: DIR.UP,
